@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Opposite Bouncing Balls</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  background:#f2f2f2;
+  font-family:Arial, sans-serif;
+}
+
+.ground{
+  position:relative;
+  width:300px;
+  height:400px;
+}
+
+.color{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  position:absolute;
+}
+
+.ball1{
+  left:60px;
+  background:rgb(20,133,240);
+  animation:bounceDown 2s infinite ease-in-out;
+}
+
+.ball2{
+  right:60px;
+  background:rgb(3, 219, 3);
+  animation:bounceUp 2s infinite ease-in-out;
+}
+
+@keyframes bounceDown{
+  0%{ top:0; }
+  50%{ top:300px; }
+  100%{ top:0; }
+}
+
+@keyframes bounceUp{
+  0%{ top:300px; }
+  50%{ top:0; }
+  100%{ top:300px; }
+}
+</style>
+</head>
+
+<body>
+
+<h2> CSS Animations Opposite Bouncing Balls</h2>
+
+<div class="ground">
+  <div class="color ball1"></div>
+  <div class="color ball2"></div>
+</div>
+
+</body>
+</html>
